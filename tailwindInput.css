@@ -1,6 +1,5 @@
 @import "tailwindcss";
 
-/* Identidade visual do app: fonte e paleta de cores (inspirada no Material Design) */
 @theme {
     --font-sans: "Roboto", sans-serif;
 
@@ -10,6 +9,5 @@
     --color-laranja: #ff9800;
     --color-fundo: #f4f6f3;
 
-    /* Tamanho extra: "xs" = celular comum. Sem prefixo = celular dobrável fechado (~280px) */
     --breakpoint-xs: 22rem;
 }

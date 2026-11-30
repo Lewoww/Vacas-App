@@ -10,22 +10,18 @@
     <link href="tailwindOutput.css" rel="stylesheet">
 </head>
 
-<!-- Celular: só o formulário. Dobrável aberto/tablet (sm): cartão. Desktop (lg): duas colunas. -->
 <body class="w-full min-h-dvh bg-fundo sm:bg-verde-fundo lg:grid lg:grid-cols-2">
 
-    <!-- Coluna da esquerda: só aparece em telas grandes (lg) -->
     <div class="hidden lg:flex flex-col items-center justify-center gap-y-6 bg-verde text-white p-12">
         <i class="material-icons !text-8xl">agriculture</i>
         <div class="text-5xl font-bold">Vaquinha app</div>
         <div class="text-xl text-center max-w-md">Controle do seu rebanho na palma da mão.</div>
     </div>
 
-    <!-- Coluna da direita: formulário de login -->
     <div class="w-full min-h-dvh flex items-center justify-center">
         <div class="w-full min-h-dvh flex flex-col justify-center gap-y-4 p-8 bg-fundo
                     sm:min-h-0 sm:w-96 sm:rounded-2xl sm:shadow-lg lg:shadow-none">
 
-            <!-- Logo (em telas grandes ele já aparece na coluna verde) -->
             <div class="flex flex-col items-center text-verde mb-6 xs:mb-12 lg:hidden">
                 <i class="material-icons !text-6xl">agriculture</i>
                 <h1 class="text-3xl">Vaquinha app</h1>
@@ -40,7 +36,6 @@
             <input id="senha" type="password" placeholder="Digite sua senha"
                 class="w-full p-4 rounded-2xl border border-gray-400 bg-white outline-0 focus:border-verde">
 
-            <!-- Apenas visual: o botão leva direto para o resumo -->
             <a href="dashboard.html"
                 class="mt-6 p-4 rounded-2xl bg-verde text-white text-center shadow-lg hover:bg-green-800">Entrar</a>
             <a href="#" class="text-center text-sm text-verde hover:underline">Esqueci minha senha</a>

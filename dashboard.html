@@ -12,7 +12,6 @@
 
 <body class="w-full min-h-dvh bg-fundo">
 
-    <!-- Menu: barra inferior no celular, barra lateral no desktop (lg) -->
     <nav class="fixed bottom-0 left-0 z-10 w-full flex flex-row justify-around items-center py-2 bg-white shadow-lg
                 lg:top-0 lg:w-60 lg:h-dvh lg:flex-col lg:justify-start lg:items-stretch lg:gap-y-2 lg:p-4">
         <div class="hidden lg:flex items-center gap-x-2 text-xl font-bold text-verde mb-8 px-3">
@@ -41,7 +40,6 @@
         </a>
     </nav>
 
-    <!-- Conteúdo: no desktop ganha margem à esquerda para não ficar embaixo do menu -->
     <main class="p-4 pb-28 xs:p-5 xs:pb-28 md:p-8 md:pb-28 lg:ml-60 lg:p-10">
 
         <header class="flex flex-row justify-between items-center">
@@ -56,7 +54,6 @@
             </div>
         </header>
 
-        <!-- Contadores: 2 colunas no celular, 4 colunas a partir do dobrável aberto (sm) -->
         <section class="grid grid-cols-2 gap-3 my-6 sm:grid-cols-4 lg:gap-6">
             <div class="p-4 rounded-2xl bg-verde text-white">
                 <div class="text-xs font-bold">Total de animais</div>
@@ -76,7 +73,6 @@
             </div>
         </section>
 
-        <!-- Cartões: um embaixo do outro no celular, lado a lado a partir do tablet (md) -->
         <div class="grid gap-6 md:grid-cols-2">
 
             <section>
@@ -84,9 +80,7 @@
                     <h2 class="text-lg">Destino do rebanho</h2>
                     <span class="text-xs font-bold text-verde">Hoje</span>
                 </div>
-                <!-- Dobrável fechado: gráfico em cima da legenda. Celular comum (xs): lado a lado -->
                 <div class="p-4 rounded-2xl bg-white flex flex-col items-center gap-4 xs:flex-row xs:gap-x-6 xl:p-8">
-                    <!-- Gráfico de rosca feito só com CSS (conic-gradient) -->
                     <div class="w-36 h-36 shrink-0 rounded-full flex items-center justify-center
                         bg-[conic-gradient(var(--color-verde)_0_46%,var(--color-verde-claro)_46%_76%,var(--color-laranja)_76%_100%)]">
                         <div class="w-24 h-24 rounded-full bg-white flex flex-col items-center justify-center">

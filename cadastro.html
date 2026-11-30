@@ -10,7 +10,6 @@
     <link href="tailwindOutput.css" rel="stylesheet">
 </head>
 
-<!-- Celular: tela cheia. Dobrável aberto, tablet e desktop (sm): formulário num cartão centralizado. -->
 <body class="w-full min-h-dvh bg-fundo sm:bg-verde-fundo sm:flex sm:items-center sm:justify-center sm:p-8">
 
     <div class="w-full bg-fundo sm:max-w-xl sm:rounded-2xl sm:shadow-lg sm:overflow-hidden">
@@ -28,7 +27,6 @@
             <input id="nascimento" type="date" value="2024-11-07" required
                 class="w-full p-3 rounded-xl border border-gray-300 bg-white outline-0 focus:border-verde">
 
-            <!-- A partir do dobrável aberto (sm) os dois IDs ficam lado a lado -->
             <div class="grid gap-4 sm:grid-cols-2">
                 <div class="flex flex-col gap-y-2">
                     <label for="id" class="mt-2 text-sm text-gray-700">ID provisório</label>
@@ -59,14 +57,13 @@
         let sexoEscolhido = 'Macho';
 
         function escolherSexo(sexo) {
-            // o botão escolhido fica com fundo verde claro, o outro fica branco
             document.getElementById('sexo-' + sexoEscolhido).classList.replace('bg-verde-fundo', 'bg-white');
             document.getElementById('sexo-' + sexo).classList.replace('bg-white', 'bg-verde-fundo');
             sexoEscolhido = sexo;
         }
 
         function salvar(event) {
-            event.preventDefault(); // não deixa o formulário recarregar a página
+            event.preventDefault();
 
             const animal = {
                 id: document.getElementById('id').value,
@@ -75,7 +72,6 @@
                 sexo: sexoEscolhido
             };
 
-            // guarda no localStorage do navegador (simula o back-end)
             const animais = JSON.parse(localStorage.getItem('animais') || '[]');
             animais.unshift(animal);
             localStorage.setItem('animais', JSON.stringify(animais));
