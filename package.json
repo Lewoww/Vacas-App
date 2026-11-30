@@ -1,0 +1,14 @@
+{
+  "name": "vaquinha-app",
+  "version": "1.0.0",
+  "description": "Trabalho de DSW2 - Vaquinha app",
+  "scripts": {
+    "tailwind-watch": "npx @tailwindcss/cli -i ./tailwindInput.css -o ./tailwindOutput.css --watch"
+  },
+  "author": "Leonardo Shoji Ishiy",
+  "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
