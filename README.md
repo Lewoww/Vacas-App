@@ -1,34 +1,38 @@
 # Vaquinha app
 
-Trabalho de DSW2 - Leonardo Shoji Ishiy - 823830
+Trabalho 2 de Desenvolvimento de Software para Web 2 (UFSCar).
 
-App para o produtor rural acompanhar o rebanho: resumo, lista de animais e cadastro de nascimentos.
+Aplicação responsiva em React para acompanhar o rebanho de uma fazenda. A interface mantém o conceito visual do primeiro trabalho e agora tem navegação e telas funcionais para resumo, consulta de animais e cadastro de nascimentos.
 
-## Telas
+## Requisitos implementados
 
-- `index.html` - login
-- `dashboard.html` - resumo do rebanho
-- `lista.html` - lista de animais com busca e filtro
-- `cadastro.html` - cadastro de nascimento
+- **R1, R2 e R3:** identidade visual consistente e interface responsiva para celular, tablet e desktop.
+- **R4:** telas de resumo, rebanho e cadastro; busca por ID, filtro por sexo e cadastro de nascimento funcionam.
+- **R5:** consulta de clima atual pela API pública Open-Meteo, com estados de carregamento e erro.
+- **R6:** API de geolocalização do navegador para consultar o clima na localização do usuário. A permissão é solicitada apenas quando a pessoa seleciona “Usar minha localização”.
+- Os animais criados ficam salvos no `localStorage` do navegador.
 
-## Como rodar
+O clima inicial é consultado para São Carlos, SP. A localização do usuário requer conexão HTTPS (ou `localhost`) e autorização do navegador. Os dados de animais são locais e simulam o back-end nesta etapa.
+
+## Como executar
+
+Requer Node.js 18 ou superior.
 
 ```sh
 npm install
-npm run tailwind-watch
+npm run dev
 ```
 
-Depois abra o `index.html` no navegador (ou use o Live Server do VSCode).
+Abra o endereço local informado pelo Vite. Para gerar a versão de produção:
 
-## Responsividade (Tailwind CSS)
+```sh
+npm run build
+npm run preview
+```
 
-Mobile-first: a classe sem prefixo vale para a menor tela; cada prefixo vale "daquele tamanho para cima".
+## Estrutura
 
-| Prefixo | A partir de | Aparelho | O que muda |
-|---|---|---|---|
-| (nenhum) | 0px | Dobrável fechado (~280px) | Tudo em 1 coluna, gráfico em cima da legenda |
-| `xs:` (criado no `@theme`) | 352px | Celular comum | Gráfico ao lado da legenda, números maiores |
-| `sm:` | 640px | Dobrável aberto | Login e cadastro em cartão, 4 contadores, lista em 2 colunas |
-| `md:` | 768px | Tablet em pé | Cartões do resumo lado a lado |
-| `lg:` | 1024px | Tablet deitado / desktop | Menu vira barra lateral, login em duas colunas |
-| `xl:` | 1280px | Desktop grande | Lista em 3 colunas |
+- `src/App.jsx` — telas, navegação, estado, persistência e integrações de rede.
+- `src/styles.css` — identidade visual e regras responsivas.
+- `src/main.jsx` — inicialização do React.
+- `index.html` — documento de entrada do Vite.
